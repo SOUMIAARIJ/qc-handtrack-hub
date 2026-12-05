@@ -1,0 +1,34 @@
+{
+  "name": "qc-handtrack-hub",
+  "private": true,
+  "version": "2.1.0",
+  "type": "module",
+  "description": "Quantum Code Club \u2014 HandTrack Gaming Hub (Cyber Connect, Neon Hockey, Face Puzzle)",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "node scripts/ensure-logo.mjs && node scripts/sync-mediapipe.mjs && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "postinstall": "node scripts/ensure-logo.mjs && node scripts/sync-mediapipe.mjs"
+  },
+  "dependencies": {
+    "@fontsource/cairo": "^5.2.5",
+    "@fontsource/inter": "^5.2.5",
+    "@fontsource/orbitron": "^5.2.5",
+    "@mediapipe/hands": "0.4.1675469240",
+    "framer-motion": "^12.23.12",
+    "i18next": "^25.6.0",
+    "lucide-react": "0.546.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-i18next": "^16.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.2",
+    "@vitejs/plugin-react": "^5.0.4",
+    "tailwindcss": "^4.2.2",
+    "vite": "^7.1.12"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
