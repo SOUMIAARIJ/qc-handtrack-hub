@@ -1,8 +1,6 @@
 import i18n from "i18next";
 import { initReactI18next } from "react-i18next";
-
 const STORAGE_KEY = "qc_hub_lang";
-
 function detectInitialLang() {
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
@@ -12,7 +10,6 @@ function detectInitialLang() {
   }
   return "en";
 }
-
 const resources = {
   en: {
     translation: {
